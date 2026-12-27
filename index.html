@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gigspare: get Mac disk space back without deleting files</title>
+<meta name="description" content="Gigspare finds identical files on your Mac and lets them share one copy on disk. Clean up 9.70 GB free every month.">
+<meta property="og:title" content="Gigspare: get your gigs back, keep your files">
+<meta property="og:description" content="Identical files share one copy, and clutter goes to the Trash. 9.70 GB is free every month.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header><img src="icon.png" alt=""><span>Gigspare</span><a href="#price">Price</a></header>
+  <main>
+    <div class="hero">
+      <h1>Get your gigs back. Keep your files.</h1>
+      <p>Your Mac probably stores some files twice. Gigspare lets identical files share one copy on disk, so you get the space back and both files stay where they are. You can clean 9.70 GB free every month.</p>
+      <div>
+        <a class="button" data-link="downloadURL" hidden>Download free for Mac</a>
+        <a class="button" data-soon href="#price">See what's free</a>
+      </div>
+      <div class="demo" aria-labelledby="demo-title">
+        <div class="files">
+          <div class="file">Holiday video.mov<small>Movies, 2.4 GB</small></div>
+          <div class="file">Holiday video copy.mov<small>Downloads, 2.4 GB</small></div>
+        </div>
+        <div class="disk" id="disk" aria-hidden="true"></div>
+        <div class="demo-row">
+          <div><div class="soft" id="demo-title">Space used on disk</div><div class="figure" id="figure" aria-live="polite">4.8 GB</div></div>
+          <button class="button" id="share" type="button">Share one copy</button>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2>You choose. Then it checks.</h2>
+      <p class="soft" style="margin-top:16px">Scanning only reads. You see each file, why it's listed, and how much space it would give back before anything changes.</p>
+      <figure><img class="shot" src="app-disk.png" width="1600" height="1077" alt="Gigspare's Disk page listing files that can be stored smaller, each with a reason and a size"><figcaption>The Disk page, shown with sample files.</figcaption></figure>
+      <div class="list">
+        <div><h3>Every byte compared</h3><p class="soft">Files are compared in full before they share a copy. A match by name or size isn't enough.</p></div>
+        <div><h3>Edit one, the other stays</h3><p class="soft">Shared files are still separate files. Change one and your Mac stores the difference.</p></div>
+        <div><h3>Undo for 90 days</h3><p class="soft">File changes are kept in a history you can undo. Items in the Trash can be put back until you empty it.</p></div>
+        <div><h3>Busy files left alone</h3><p class="soft">Files that are open, locked, changed in the last hour or synced by iCloud are skipped.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>The rest of the clutter, too</h2>
+      <div class="clean" id="clean">
+        <div class="coin"><svg viewBox="0 0 280 280" aria-hidden="true"><g id="rim"></g><circle cx="140" cy="140" r="112" fill="none" stroke="currentColor" stroke-opacity=".5"/></svg>
+          <div class="coin-text"><span class="figure" id="clean-figure">0 MB</span><span class="soft" id="clean-note">Ready</span></div></div>
+        <div><ul class="queue" id="queue"></ul>
+          <button class="button" id="clean-button" type="button">Clean up</button>
+          <p class="soft" style="font-size:15px;margin-top:10px">A demonstration with sample files. In the app, each file moves only once it has really been cleaned.</p></div>
+      </div>
+      <div class="list">
+        <div><h3>Idle files</h3><p class="soft">Stored smaller with compression built into macOS. They open as they always did.</p></div>
+        <div><h3>Caches and build files</h3><p class="soft">Moved to the Trash when you say so. Apps make them again when needed.</p></div>
+        <div><h3>Finished AI agent worktrees</h3><p class="soft">Offered only when every commit is on a branch and nothing in the folder is unsaved.</p></div>
+        <div><h3>Memory</h3><p class="soft">See which apps hold it, and quit the ones you've stopped using.</p></div>
+        <div><h3>Messy folders</h3><p class="soft">Sort by type, month, website or topic, with a preview first.</p></div>
+        <div><h3>Old apps</h3><p class="soft">Uninstall an app together with the files it left elsewhere.</p></div>
+      </div>
+    </section>
+
+    <section id="price">
+      <h2>9.70 GB free, every month.</h2>
+      <div class="price">
+        <div><div class="amount">Free</div><ul><li>Scan your whole Mac</li><li>Clean up 9.70 GB each month, with a free account</li><li>Undo and history</li></ul></div>
+        <div>
+          <div class="amount">$19</div><ul><li>No cleaning limit</li><li>Memory, Organize, Uninstall and Auto Care</li><li>One payment, two Macs, no subscription</li></ul>
+          <p style="margin-top:20px"><a class="button" data-link="buyURL" hidden>Buy Gigspare</a><span class="soft" data-soon>Not on sale yet. This is the planned price.</span></p>
+        </div>
+      </div>
+      <form id="waitlist" hidden>
+        <label for="email">Get one email when the full version goes on sale</label>
+        <input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        <button class="button">Tell me</button>
+        <p class="soft" id="waitlist-note" role="status" style="width:100%">Used only for that email. <a href="privacy.html">Privacy</a></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <div style="margin-top:20px">
+        <details><summary>How much space will I get back?</summary><p>It depends on what's on your Mac. The free scan shows your own estimate before you pay. If you have few duplicates or idle files, it may not be much.</p></details>
+        <details><summary>Are shared files a backup of each other?</summary><p>No. They rely on the same place on your disk. Keep a real backup, such as Time Machine.</p></details>
+        <details><summary>Why hasn't my free space changed yet?</summary><p>Time Machine snapshots can hold on to old data for about a day. Cleaned items also take up space until you empty the Trash.</p></details>
+        <details><summary>How does the free 9.70 GB work?</summary><p>Sign in with your email and you can clean 9.70 GB each calendar month. It's counted per person and per Mac: using a second Mac shares the same 9.70 GB, and a new account doesn't renew a Mac that has used its share. Anything you undo is given back.</p></details>
+        <details><summary>What does Gigspare send about me?</summary><p>Nothing about which files you have. For the free allowance it sends your email address, a fingerprint of your Mac and how much was cleaned. Activating a license sends a fingerprint of the code. There's no tracking.</p></details>
+        <details><summary>Why does macOS warn me when I open it?</summary><p>Gigspare is new and hasn't been checked by Apple yet, so macOS blocks it the first time. If you're happy to go ahead, open System Settings, choose Privacy &amp; Security, and click Open Anyway. If you'd rather wait for a version checked by Apple, that's a sensible choice.</p></details>
+        <details><summary>How well tested is it?</summary><p>It has automated tests, but few people have used it so far, and it hasn't been tried on an Intel Mac. Keep a backup and start with a few items.</p></details>
+        <details><summary>Which Macs does it run on?</summary><p>macOS 14 or later, with an APFS disk, which is the standard format on modern Macs.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Gigspare</span><a href="privacy.html">Privacy</a><a data-mail hidden>Contact</a></footer>
+</div>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
